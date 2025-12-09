@@ -1,0 +1,266 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+    
+body {
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+  
+.nav-container {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+        
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 70px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  text-decoration: none;
+}
+        
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+        
+.nav-link {
+  text-decoration: none;
+  color: #34495e;
+  font-weight: 500;
+  padding: 10px 0;
+  position: relative;
+  transition: color 0.3s;
+}
+        
+.nav-link:hover {
+  color: #3498db;
+}
+                
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: #3498db;
+  transition: width 0.3s;
+}
+        
+.nav-link:hover::after {
+  width: 100%;
+}
+        
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+}
+        
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background-color: #2c3e50;
+  border-radius: 3px;
+  transition: all 0.3s;
+}
+        
+@media (max-width: 768px) {
+  .hamburger {
+  display: flex;
+}
+
+.nav-menu {
+  position: fixed;
+  left: -100%;
+  top: 70px;
+  flex-direction: column;
+  background-color: #fff;
+  width: 100%;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+  gap: 0;
+}
+            
+.nav-menu.active {
+  left: 0;
+}
+            
+.nav-item {
+  margin: 15px 0;
+  }
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(100, 116, 139, 0.5);
+    border-radius: 4px;
+}
+
+.fleet-head h2 {
+  font-weight: 800;
+  font-size: 2.3rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #121212ff;
+  text-shadow: 2px 2px #2A9D8F;
+}
+
+header {
+  background: #007bff; 
+  color: white; 
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 900px;
+  margin: 1rem auto;
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  margin-top: 0;
+  text-align: center;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  background: #e6e9edff;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #264653;
+  color: white;
+}
+
+button, input[type=submit] {
+  background: #264653;
+  border: none;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+  
+button:hover, input[type=submit]:hover {
+  background: #E9C46A;
+}
+
+form {
+  margin-bottom: 1rem;
+  background: #e9ecef;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.2rem;
+}
+  
+input[type=text], input[type=number], select, input[type=date], textarea {
+  width: 100%;
+  padding: 0.4rem;
+  box-sizing: border-box;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.flex-col {
+  flex: 1 1 200px;
+}
+
+.message {
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.message.success {
+  background: #d4edda;
+  color: #155724;
+}
+  
+.message.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+@media (max-width: 600px) {
+  .flex-row {
+    flex-direction: column;
+  }
+}
+
+.maintenance-log {
+  background: #f1f3f5;
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.maintenance-log p {
+  margin: 0.2rem 0;
+}
+
+.btn-danger {
+  background: #dc3545;
+}
+
+.btn-danger:hover {
+  background: #a71d2a;
+}
+
+.details {
+  margin-top: 0.5rem;
+}
